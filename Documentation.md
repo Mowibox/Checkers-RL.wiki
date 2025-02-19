@@ -66,7 +66,7 @@ The `reset()` method reinitializes the board to its starting state and sets the 
 The environment accepts the following parameters during initialization:
 
 - `human_play`: (Optional) Specifies if a human will play and which player (1 for White, 3 for Black).
-- `stalemate_threshold`: (Default: 50) Number of consecutive non-capture moves before declaring a draw.
+- `stalemate_threshold`: (Default: 25) Number of consecutive non-capture moves before declaring a draw.
 
 Usage example:
 ```python
