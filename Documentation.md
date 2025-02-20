@@ -1,8 +1,13 @@
 # Checkers-RL
 
-![checkers_env](https://github.com/user-attachments/assets/ad665ed8-6272-40bf-997f-f7facd41e5c7)
+<p align="center">
+  <img src=https://github.com/user-attachments/assets/ad665ed8-6272-40bf-997f-f7facd41e5c7 alt="checkers_env">
+  <br>
+</p>
 
+<p align="center">
 This wiki contains general informations about the Checkers-RL environment.
+</p>
 
 ## Description 
 
