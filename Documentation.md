@@ -42,11 +42,25 @@ For an 8x8 board, the game begins with:
 - 12 Black pawns (`3`) positioned on the top three rows of the board.
 - The current player is set to `1` (White).
 
-## Rewards 
+## Rewards  
 
-Rewards schedule:
-- Win condition: +1 for the current player or -1 for the opponent upon victory.
-- Stalemate: 0 if the maximum number of uncaptured actions (`stalemate_threshold`) is reached.
+The reward function is defined as:
+
+```math
+R = W + w_0p + w_1t + w_2c_m + w_3d + w_4b + w_5c_c + w_6c_{kc}
+```
+
+where:
+- $W$ is `+250` for winning, `-250` for losing, and `0` for a draw.
+- $p$ is the pawn advantage.
+- $t$ is the number of pawns threatened by the opponent.
+- $c_m$ is the number of captures available.
+- $d$ is the number of pairs of pawns aligned diagonally.
+- $b$ is the control of the backrow bridge.
+- $c_c$ is the number of pawns controlling the central tiles.
+- $c_{kc}$ is the number of kings controlling the central tiles.
+
+The weights $w_i$ can be adjusted to modify the reward function based on strategic importance (Some components have a greater impact because they occur more frequently).
 
 ## Episode end
 
