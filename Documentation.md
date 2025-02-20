@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-This wiki contains general informations about the [Checkers-RL](https://github.com/Mowibox/Checkers-RL/tree/main) environment.
+This wiki contains general informations about the Checkers-RL environment.
 </p>
 
 ## Description 
 
-The Checkers-RL environment is designed to simulate a game of [Checkers](https://en.wikipedia.org/wiki/Checkers) (Draughts). It includes player human support and customizable parameters.
+The [Checkers-RL](https://github.com/Mowibox/Checkers-RL/tree/main) environment is designed to simulate a game of [Checkers](https://en.wikipedia.org/wiki/Checkers) (Draughts). It includes player human support and customizable parameters.
 
 ## Action space
 
