@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-This wiki contains general informations about the Checkers-RL environment.
+This wiki contains general informations about the [Checkers-RL](https://github.com/Mowibox/Checkers-RL/tree/main) environment.
 </p>
 
 ## Description 
