@@ -24,7 +24,7 @@ The action space is a tuple of coordinates representing a move on the board:
 The valid moves include:
 
 - Normal moves: Moving to an adjacent empty tile.
-- Capture move: Jumping over an opponent's pawn to capture it. Captures are mandatory.
+- Capture moves: Jumping over an opponent's pawn to capture it. Captures are mandatory.
 
 ## Observation space 
 
