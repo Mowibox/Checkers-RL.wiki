@@ -51,7 +51,7 @@ R = W + w_0p + w_1t + w_2c_m + w_3d + w_4b + w_5c_c + w_6c_{kc}
 ```
 
 where:
-- $W$ is `+250` for winning, `-250` for losing, and `0` for a draw.
+- $W$ is +250 for winning, -250 for losing, and 0 for a draw.
 - $p$ is the pawn advantage.
 - $t$ is the number of pawns threatened by the opponent.
 - $c_m$ is the number of captures available.
