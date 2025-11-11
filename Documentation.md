@@ -51,14 +51,16 @@ R = W + w_0p + w_1t + w_2c_m + w_3d + w_4b + w_5c_c + w_6c_{kc}
 ```
 
 where:
-- $W$ is +250 for winning, -250 for losing, and 0 for a draw.
-- $p$ is the pawn advantage.
-- $t$ is the number of pawns threatened by the opponent.
-- $c_m$ is the number of captures available.
-- $d$ is the number of pairs of pawns aligned diagonally.
-- $b$ is the control of the backrow bridge.
-- $c_c$ is the number of pawns controlling the central tiles.
-- $c_{kc}$ is the number of kings controlling the central tiles.
+Symbol | Meaning | Description
+-- | -- | --
+$W$ | Win/Loss/Draw reward | +250 for win, -250 for loss, 0 for draw
+$p$ | Pawn advantage | Difference in pawn count
+$t$ | Threatened pawns | Pawns threatened by the opponent
+$c_m$ | Captures available | Number of captures that can be made
+$d$ | Diagonal pairs | Number of diagonally aligned pawns
+$b$ | Backrow bridge control | Whether the backrow is controlled
+$c_c$ | Central control (pawns) | Pawns controlling central tiles
+$c_{kc}$ | Central control (kings) | Kings controlling central tiles
 
 The weights $w_i$ can be adjusted to modify the reward function based on strategic importance (Some components have a greater impact because they occur more frequently).
 
